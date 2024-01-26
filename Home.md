@@ -11,3 +11,6 @@ Even if you work in academia, it can be useful to check the content created by p
 - https://www.gtec.at/spring-school-2024/
 - https://brainproducts.zohobackstage.eu/FoundationsofEEG24
 - https://neuraltraces2024.org/
+
+Also check (for their articles/newsletter):
+- https://www.bitbrain.com/blog
