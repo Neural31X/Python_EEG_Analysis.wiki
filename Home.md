@@ -15,4 +15,4 @@ Even if you work in academia, it can be useful to check the content created by p
 Also check (for their articles/newsletter):
 - https://www.bitbrain.com/blog
 
-Recently, there is also a lot of questions being raised by the cybersecurity of BCIs - it is also an interesting field to consider :)
+Recently, there is also a lot of questions being raised by the cybersecurity of BCIs - it is also an interesting field to consider:)
